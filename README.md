@@ -14,7 +14,7 @@ For Android 8 or newer. Free, no ads.
 
 Android shows a warning because the app does not come from the Play Store.
 
-To get a new version later, download it here again and install it over the old one. Do not delete the old app first, or your quests and XP are deleted too.
+To get a new version later, download it here again and install it over the old one. Do not delete the old app first, or your quests and XP are deleted too. From version 1.1, the app asks you when a new version is ready.
 
 ## How it works
 
@@ -27,5 +27,7 @@ To get a new version later, download it here again and install it over the old o
 ## Your data
 
 Your quests stay on your phone. Only if you make an account for Friends, your email, username, level, XP, number of cleared quests and days in a row are kept on a Google Firebase server. Your friends see your results, but never your email or which quests you did. You can delete your account in the app.
+
+To see if there is a new version, the app reads a small file on this page. It sends nothing about you.
 
 *Levels only count your tasks here. The true worth of a deed is known only to Allah.*
