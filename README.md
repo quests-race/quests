@@ -25,10 +25,11 @@ To get a new version later, download it here again and install it over the old o
 - A day without a finished quest costs 50 XP, but you never lose a level.
 - **History** shows your past days, and **Trophies** shows what you have won.
 - **Friends** is a weekly league. Make an account and add friends by username.
+- **Challenge a friend**: choose one thing (for example Quran), a goal, and the date and time. The first at the goal wins.
 
 ## Your data
 
-Your quests stay on your phone. Only if you make an account for Friends, your email, username, level, XP, number of cleared quests and days in a row are kept on a Google Firebase server. Your friends see your results, but never your email or which quests you did. You can delete your account in the app.
+Your quests stay on your phone. Only if you make an account for Friends, your email, username, level, XP, number of cleared quests and days in a row are kept on a Google Firebase server. Your friends see your results, but never your email or which quests you did. A challenge (what it is, its time, and both numbers) is kept on the same server, and only the two of you can see it. You can delete your account in the app.
 
 To see if there is a new version, the app reads a small file on this page. It sends nothing about you.
 
