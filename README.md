@@ -1,3 +1,5 @@
+<img src="quests-logo.svg" alt="Quests logo" width="120">
+
 # Quests
 
 Five small challenges for every day: reading or listening to Quran, a book, dhikr, or a dua. Finish them, win XP, and race with your friends.
