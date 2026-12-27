@@ -1,8 +1,8 @@
 {
- "version": "1.3",
+ "version": "1.4",
  "news": [
-  "Challenge a friend: choose one thing, a goal, and the date and time",
-  "The first at the goal wins",
-  "Add a friend by username is easier to find"
+  "Notifications on the phone: a friend challenges you, answers, or wins",
+  "A daily reminder at the time you choose",
+  "The bell turns each kind on or off"
  ]
 }
