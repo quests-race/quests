@@ -1,6 +1,8 @@
 {
- "version": "1.2",
+ "version": "1.3",
  "news": [
-  "A new logo: a Q made of five parts, one for each quest of the day"
+  "Challenge a friend: choose one thing, a goal, and the date and time",
+  "The first at the goal wins",
+  "Add a friend by username is easier to find"
  ]
 }
